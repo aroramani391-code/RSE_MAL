@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+figures/
+data/BIG2015/
+*.pdf
+.DS_Store
+.ipynb_checkpoints/
